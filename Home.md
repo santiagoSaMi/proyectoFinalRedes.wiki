@@ -54,6 +54,11 @@ Los siguientes conceptos vistos a lo largo de la asignatura son claves para la r
 
 **Domain Name System (DNS):** El sistema de nombres de dominio es un sistema jerárquico de dominios/hostnames y direcciones IP. Tiene la función de encontrar la IP de un dominio, el cual consultamos a través de su nombre. En otras palabras, el DNS traduce el nombre de un dominio web a su equivalente en IP. Además, puede ser usado para identificar diferentes dispositivos conectados a una red. [14]
 
+## 4. Resultados y análisis
+
+## 5. Conclusiones
+
+## 6. Retos y recomendaciones
 
 ## 7. Referencias
 [1]     Cisco Packet Tracer, versión 8.2.1, Cisco Systems, San Jose, CA, 2019.
