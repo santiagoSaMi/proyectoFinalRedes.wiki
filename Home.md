@@ -27,7 +27,6 @@ Para llevar a cabo el proyecto, se realizaron los siguientes pasos:
 6. Desarrollar y configurar un servicio de navegación basado en HTTP para contenidos Web.
 7. Desarrollar e implementarlas aplicaciones de seguimiento remoto de pacientes intercomunicadas por sockets.
 8. Evaluar los resultados de la experimentación y plantear conclusiones usando el juicio de ingeniería, involucrando conceptos y herramientas de redes y comunicación de datos.
-9. Sustentar los resultados obtenidos en el proyecto y presentar la documentación y video explicativo de la solución alcanzada.
 
 ## 3. Aspectos teóricos
 Los siguientes conceptos vistos a lo largo de la asignatura son claves para la realización de este proyecto:
