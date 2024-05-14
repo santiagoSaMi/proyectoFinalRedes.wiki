@@ -20,7 +20,7 @@ Para el proyecto, se busca que el grupo ponga en práctica todos los conceptos a
 ## 2. Metodología
 Para llevar a cabo el proyecto, se realizaron los siguientes pasos:
 1. Desarrollar un esquema direccionamiento IPv4 para una topología de red propuesta a través del diseño estructurado de red. 
-2. Simular redes de área hogar, oficina y empresarial, basadas en tecnologías LAN y WLAN, interconexiónWANeIPv4en Cisco Packet Tracer para una solución de seguimiento remoto de pacientes.
+2. Simular redes de área hogar, oficina y empresarial, basadas en tecnologías LAN y WLAN, interconexión WAN e IPv4en Cisco Packet Tracer para una solución de seguimiento remoto de pacientes.
 3. Configurar servicios de direccionamiento IPv4 (DHCP y DNS).
 4. Configurar servicios de enrutamiento como EIGRP para redes IPv4.
 5. Configurar el servicio de resolución de direcciones de red (NAT).
