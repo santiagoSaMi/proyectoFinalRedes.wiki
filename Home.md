@@ -32,7 +32,7 @@ Para llevar a cabo el proyecto, se realizaron los siguientes pasos:
 ## 3. Aspectos teóricos
 Los siguientes conceptos vistos a lo largo de la asignatura son claves para la realización de este proyecto:
 
-**Red de Área Local (LAN):** Una red de área local (LAN) es una red de computadoras que abarca un área pequeña, como una casa, un edificio de oficinas o un campus universitario. Las LAN permiten la comunicación entre dispositivos cercanos, como computadoras, impresoras y dispositivos de almacenamiento, utilizando tecnologías de red cableadas e inalámbricas.[11]
+**Local Area Network (LAN):** Una red de área local (LAN) es una red de computadoras que abarca un área pequeña, como una casa, un edificio de oficinas o un campus universitario. Las LAN permiten la comunicación entre dispositivos cercanos, como computadoras, impresoras y dispositivos de almacenamiento, utilizando tecnologías de red cableadas e inalámbricas.[11]
 
 **Switch Cisco:** Un switch Cisco es un dispositivo de red utilizado para interconectar dispositivos en una LAN. Los switches operan en la capa de enlace de datos del modelo OSI y facilitan la comunicación entre dispositivos al aprender y enviar tráfico a través de puertos específicos.[10]
 
@@ -42,7 +42,7 @@ Los siguientes conceptos vistos a lo largo de la asignatura son claves para la r
 
 **VLAN (Virtual LAN):** Una VLAN es una red lógica que agrupa dispositivos en una LAN, incluso si no están físicamente conectados al mismo switch. Las VLANs permiten segmentar una red física en múltiples redes lógicas, lo que mejora la seguridad, la gestión de tráfico y la escalabilidad de la red.[7]
 
-**Protocolo Spanning Tree (STP, 802.1D):** El protocolo Spanning Tree (STP) es un protocolo de red utilizado para evitar bucles en topologías de red redundantes. STP opera a nivel de capa 2 del modelo OSI y selecciona automáticamente los caminos óptimos a través de la red, desactivando los puertos redundantes para evitar bucles de datos.[6]
+**Spanning Tree Protocol (STP, 802.1D):** El protocolo Spanning Tree (STP) es un protocolo de red utilizado para evitar bucles en topologías de red redundantes. STP opera a nivel de capa 2 del modelo OSI y selecciona automáticamente los caminos óptimos a través de la red, desactivando los puertos redundantes para evitar bucles de datos.[6]
 
 **Telnet:** Telnet es un protocolo de red utilizado para acceder y gestionar dispositivos de forma remota a través de la red. Telnet permite a los usuarios iniciar sesiones de terminal en dispositivos remotos y ejecutar comandos como si estuvieran físicamente conectados al dispositivo.[5]
 
