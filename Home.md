@@ -46,7 +46,13 @@ Los siguientes conceptos vistos a lo largo de la asignatura son claves para la r
 
 **Telnet:** Telnet es un protocolo de red utilizado para acceder y gestionar dispositivos de forma remota a través de la red. Telnet permite a los usuarios iniciar sesiones de terminal en dispositivos remotos y ejecutar comandos como si estuvieran físicamente conectados al dispositivo.[5]
 
+**Internet Protocol (IP):** El protocolo de Internet es una serie de reglas y limitaciones para la comunicación a través de Internet o en una red local. Gracias al protocolo, podemos tener enrutamiento de red interconectado con reenvío de paquetes. Existen distintos protocolos de Internet; no obstante, el más común y popular por el momento es IPv4. [13]
 
+**Internet Protocol version 4 (IPv4):** Es un protocolo de Internet muy popular para la comunicación a través de Internet basado en direcciones. Una dirección IPv4 es una cadena de 32 bits que identifica un dispositivo en una red, siendo formado por 4 octetos en total. El IPv4 identificará la red y el host individual en la red, convirtiéndolo, a diferencia del protocolo TCP, en un protocolo sin conexión. [13]
+
+**Dynamic Host Configuration Protocol (DHCP):** El protocolo de configuración dinámica es un protocolo de administración de red usado en redes TCP/IP. Un servidor designado llamado servidor DHCP asigna de manera automática las direcciones IP y otras configuraciones de red como la máscara de subred, la puerta de enlace predeterminada y servidor DNS a los dispositivos conectados para su correcto funcionamiento. DHCP brinda a los hosts los datos para una configuración TCP/IP adecuada. [12]
+
+**Domain Name System (DNS):** El sistema de nombres de dominio es un sistema jerárquico de dominios/hostnames y direcciones IP. Tiene la función de encontrar la IP de un dominio, el cual consultamos a través de su nombre. En otras palabras, el DNS traduce el nombre de un dominio web a su equivalente en IP. Además, puede ser usado para identificar diferentes dispositivos conectados a una red. [14]
 
 
 ## 7. Referencias
@@ -70,4 +76,10 @@ Los siguientes conceptos vistos a lo largo de la asignatura son claves para la r
 
 ​[10]	Cisco Systems Inc, “Lo que usted necesita saber sobre routers y switches.”, San José, 2012. [En línea]. Disponible en: https://www.cisco.com/c/dam/global/es_mx/assets/ofertas/desconectadosanonimos/routing/pdfs/brochure_redes.pdf
 
-​[11]	Cloudfare, “¿Qué es una LAN (red de área local)?”, Cloudfare. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://www.cloudflare.com/es-es/learning/network-layer/what-is-a-lan/ 
+​[11]	Cloudfare, “¿Qué es una LAN (red de área local)?”, Cloudfare. Consultado: el 3 de abril de 2024. [En línea]. Disponible en: https://www.cloudflare.com/es-es/learning/network-layer/what-is-a-lan/
+
+​​[12]	M. Pramatarov, “What is DHCP? How does the DHCP server work?”, CloudDNS. Consultado: el 2 de mayo de 2024. [En línea]. Disponible en: https://www.cloudns.net/blog/dhcp-server/ 
+
+​[13]	M. Pramatarov, “What is IPv4? Everything you need to know ”, CloudDNS. Consultado: el 2 de mayo de 2024. [En línea]. Disponible en: https://www.cloudns.net/blog/what-is-ipv4-everything-you-need-to-know/#IPv4_meaning 
+
+​[14]	M. Pramatarov, “What is DNS? How does Domain Name System work?”, CloudDNS. Consultado: el 2 de mayo de 2024. [En línea]. Disponible en: https://www.cloudns.net/blog/what-is-dns/
