@@ -70,7 +70,7 @@ Llevamos a cabo la configuración de los dispositivos de red, siguiendo las inst
 
 Validamos nuestra configuración mediante pruebas exhaustivas de conectividad y funcionalidad. Realizamos verificaciones de ping, trazas de ruta y pruebas de acceso a servicios para garantizar que todos los dispositivos y servicios de red estuvieran funcionando correctamente.
 
-Evaluación del Flujo de Datos de la Solución de Seguimiento Remoto de Pacientes:
+**Evaluación del Flujo de Datos de la Solución de Seguimiento Remoto de Pacientes:**
 
 Para evaluar el flujo de datos de la solución de seguimiento remoto de pacientes, realizamos un análisis detallado del proceso desde la captura de datos en la aplicación "Tracker App" hasta su visualización en la aplicación "Tracker Dashboard".
 
@@ -81,8 +81,10 @@ Justificamos nuestro análisis demostrando cómo los datos de temperatura son ca
 Estos resultados y análisis demuestran el éxito en el diseño, implementación y evaluación de la topología de red para el seguimiento remoto de pacientes. Hemos cumplido con todos los objetivos y requisitos establecidos en el proyecto final, asegurando la funcionalidad y eficacia de la solución propuesta.
 
 ## 5. Conclusiones
+Durante el desarrollo del proyecto, se puso en práctica los conceptos claves vistos a lo largo de la materia de Redes y Comunicación de datos y, con ello, se pudo demostrar nuestro dominio en de ello a través de Cisco Packet Tracer, la cual es una herramienta muy importante y recurrente en la implementación y administración de redes en el mundo profesional. En resumen, este laboratorio proporcionó una valiosa experiencia y práctica acerca de los temas aprendidos a lo largo del semestre y dando un primer paso para la gestión de redes en el mundo laboral.
 
 ## 6. Retos y recomendaciones
+Durante el último tramo, tuvimos problemas con la implementación de la página web, debido a que requería una configuración previa y una implementación de código. Sin embargo, en la última clase del semestre aprendimos cómo se llevaba esta tarea a cabo. En resumen, los demás conocimientos de topología, enrutamiento, configuración, etc. ya los teníamos dominados.
 
 ## 7. Referencias
 [1]     Cisco Packet Tracer, versión 8.2.1, Cisco Systems, San Jose, CA, 2019.
