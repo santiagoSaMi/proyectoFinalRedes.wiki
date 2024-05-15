@@ -54,6 +54,31 @@ Los siguientes conceptos vistos a lo largo de la asignatura son claves para la r
 **Domain Name System (DNS):** El sistema de nombres de dominio es un sistema jerárquico de dominios/hostnames y direcciones IP. Tiene la función de encontrar la IP de un dominio, el cual consultamos a través de su nombre. En otras palabras, el DNS traduce el nombre de un dominio web a su equivalente en IP. Además, puede ser usado para identificar diferentes dispositivos conectados a una red. [14]
 
 ## 4. Resultados y análisis
+**Desarrollo del Esquema de Direccionamiento IPv4:**
+
+Empezamos el proceso de desarrollo del esquema de direccionamiento IPv4 siguiendo el enfoque estructurado propuesto en clase. Esto incluyó la comprensión de los requisitos de red presentados en la topología propuesta y la aplicación de principios de subneteo para diseñar un esquema de direcciones eficiente y escalable.
+
+Documentamos cuidadosamente cada paso del proceso, desde la identificación de las subredes hasta la asignación de direcciones IP a dispositivos específicos en la red empresarial. Utilizamos las tablas de subneteo y direccionamiento para organizar y visualizar la distribución de direcciones IP en la red.
+
+Nuestro esquema de direccionamiento IPv4 se basó en una cuidadosa planificación para garantizar la optimización del espacio de direcciones y la eficiencia en el enrutamiento de paquetes dentro de la red. Consideramos factores como la cantidad de dispositivos, el tráfico esperado y los requisitos de seguridad al diseñar nuestro esquema de direcciones.
+
+**Montaje, Configuración y Validación de Protocolos y Servicios de Red:**
+
+Una vez completado el diseño del esquema de direccionamiento, procedimos a montar la topología de red en Cisco Packet Tracer utilizando los dispositivos especificados en el proyecto. Esto incluyó la selección y colocación adecuada de routers, switches y dispositivos inalámbricos según la topología propuesta.
+
+Llevamos a cabo la configuración de los dispositivos de red, siguiendo las instrucciones proporcionadas en el proyecto. Esto implicó la configuración básica de routers y switches, así como la implementación de servicios de red como DHCP, DNS y NAT según los requisitos establecidos en el proyecto.
+
+Validamos nuestra configuración mediante pruebas exhaustivas de conectividad y funcionalidad. Realizamos verificaciones de ping, trazas de ruta y pruebas de acceso a servicios para garantizar que todos los dispositivos y servicios de red estuvieran funcionando correctamente.
+
+Evaluación del Flujo de Datos de la Solución de Seguimiento Remoto de Pacientes:
+
+Para evaluar el flujo de datos de la solución de seguimiento remoto de pacientes, realizamos un análisis detallado del proceso desde la captura de datos en la aplicación "Tracker App" hasta su visualización en la aplicación "Tracker Dashboard".
+
+Utilizamos capturas de paquetes con el simulador y aplicamos filtros para identificar y analizar el flujo de datos a lo largo de la red. Esto nos permitió verificar la correcta transmisión de datos desde el dispositivo del paciente hasta el servidor "Tracker Server" y su posterior entrega a la aplicación "Tracker Dashboard" en el computador portátil del doctor.
+
+Justificamos nuestro análisis demostrando cómo los datos de temperatura son capturados por la aplicación en el dispositivo del paciente, enviados al servidor para su procesamiento y finalmente presentados al médico para su revisión. También destacamos cualquier problema o inconveniente encontrado durante el proceso y proporcionamos soluciones o recomendaciones para abordarlos.
+
+Estos resultados y análisis demuestran el éxito en el diseño, implementación y evaluación de la topología de red para el seguimiento remoto de pacientes. Hemos cumplido con todos los objetivos y requisitos establecidos en el proyecto final, asegurando la funcionalidad y eficacia de la solución propuesta.
 
 ## 5. Conclusiones
 
